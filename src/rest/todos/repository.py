@@ -18,16 +18,14 @@ class TodoRepository:
     def create(self, description: str) -> dict:
         document = {
             "description": description,
-            "created_at": datetime.now(timezone.utc),
+            "created_at": self._now(),
         }
         result = self._collection.insert_one(document)
         document["_id"] = result.inserted_id
         return self._to_dict(document)
 
     @staticmethod
-    def _to_dict(document: dict) -> dict:
-        return {
-            "id": str(document["_id"]),
-            "description": document["description"],
-            "created_at": document["created_at"].isoformat(),
-        }
+    def _now() -> datetime:
+        """UTC time truncated to milliseconds to match BSON date"""
+        now = datetime.now(timezone.utc)
+        return now.replace(microsecond=(now.microsecond // 1000) * 1000)
