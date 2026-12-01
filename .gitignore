@@ -1,0 +1,20 @@
+# MongoDB data files 
+src/db/
+
+# Temp files 
+src/tmp/
+
+# Frontend dependencies
+node_modules/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Local environment variables
+.env
