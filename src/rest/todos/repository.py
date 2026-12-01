@@ -1,12 +1,13 @@
 """Data access layer for todos module that talks to mongoDB"""
 from datetime import datetime, timezone
 from typing import List
+
 from pymongo import ASCENDING
 from pymongo.collection import Collection
 
 
 class TodoRepository:
-    """persists and retrieves todo documents from a mongoDB collection"""
+    """Persists and retrieves todo documents from collection"""
 
     def __init__(self, collection: Collection) -> None:
         self._collection = collection
@@ -26,6 +27,15 @@ class TodoRepository:
 
     @staticmethod
     def _now() -> datetime:
-        """UTC time truncated to milliseconds to match BSON date"""
+        """Current UTC time truncated to milliseconds to match BSON date precision"""
         now = datetime.now(timezone.utc)
         return now.replace(microsecond=(now.microsecond // 1000) * 1000)
+
+    @staticmethod
+    def _to_dict(document: dict) -> dict:
+        """Convert a Mongo document into the API's representation."""
+        return {
+            "id": str(document["_id"]),
+            "description": document["description"],
+            "created_at": document["created_at"].isoformat(),
+        }
