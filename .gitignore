@@ -17,4 +17,4 @@ __pycache__/
 .idea/
 
 # Local environment variables
-.env
+.env*.log
