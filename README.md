@@ -91,3 +91,7 @@ Most of my time went here. The starter Docker setup is from around 2021, and a l
 - Production settings: `SECRET_KEY` and `DEBUG` from env vars, CORS limited to the frontend's origin, and gunicorn instead of `runserver`.
 - Pagination (the `{"todos": [...]}` wrapper leaves room for it), an index on `created_at`, and edit and delete.
 - Tests for the form and the `useTodos` hook.
+
+## How I worked
+
+I used an AI assistant as a mentor while doing this: to help diagnose the build errors, suggest and discuss design options, and review my code. I ran and debugged everything on my own machine, chose which approaches to go with, and can walk through any part of the code and the reasoning behind it.
