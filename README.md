@@ -5,7 +5,7 @@ A small todo app with a React frontend, a Django REST API and MongoDB, all runni
 ## Running it
 
 ```bash
-git clone https://github.com/<your-username>/adbrew-todo.git
+git clone https://github.com/RuchaChavan21/adbrew-todo.git
 cd adbrew-todo
 docker compose up -d --build
 ```
