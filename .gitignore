@@ -17,4 +17,8 @@ __pycache__/
 .idea/
 
 # Local environment variables
-.env*.log
+.env
+
+# Logs and local Django SQLite file (the app uses MongoDB only)
+*.log
+src/rest/mydatabase
