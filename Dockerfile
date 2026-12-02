@@ -15,19 +15,16 @@ RUN echo "deb https://dl.yarnpkg.com/debian/ stable main" | tee /etc/apt/sources
 RUN apt-get -y update
 RUN apt-get install -y yarn
 
-# Install Yarn
-RUN apt-get install -y yarn
 
 # Install PIP
 RUN pip install "pip<24.1"
 
 
-ENV ENV_TYPE staging
-ENV MONGO_HOST mongo
-ENV MONGO_PORT 27017
-##########
+ENV ENV_TYPE=staging
+ENV MONGO_HOST=mongo
+ENV MONGO_PORT=27017
 
-ENV PYTHONPATH=$PYTHONPATH:/src/
+ENV PYTHONPATH=/src/
 
 # copy the dependencies file to the working directory
 COPY src/requirements.txt .

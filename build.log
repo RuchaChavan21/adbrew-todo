@@ -1,0 +1,396 @@
+time="2026-12-01T22:33:28+05:30" level=warning msg="/Users/ruchachavan/adbrew-todo/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Image adbrew-todo-app Building 
+ Image adbrew-todo-api Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 929B done
+#1 DONE 0.0s
+
+#2 [api internal] load build definition from Dockerfile
+#2 transferring dockerfile: 855B done
+#2 DONE 0.0s
+
+#3 [api internal] load metadata for docker.io/library/python:3.8
+#3 DONE 0.3s
+
+#4 [api internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [app stage-0  1/12] FROM docker.io/library/python:3.8@sha256:d411270700143fa2683cc8264d9fa5d3279fd3b6afff62ae81ea2f9d070e390c
+#5 resolve docker.io/library/python:3.8@sha256:d411270700143fa2683cc8264d9fa5d3279fd3b6afff62ae81ea2f9d070e390c done
+#5 DONE 0.0s
+
+#6 [api internal] load build context
+#6 transferring context: 65B done
+#6 DONE 0.0s
+
+#7 [app stage-0  8/12] RUN apt-get install -y yarn
+#7 CACHED
+
+#8 [app stage-0  5/12] RUN curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | apt-key add -
+#8 CACHED
+
+#9 [app stage-0  7/12] RUN apt-get -y update
+#9 CACHED
+
+#10 [app stage-0  3/12] RUN apt-get -y update
+#10 CACHED
+
+#11 [app stage-0  9/12] RUN apt-get install -y yarn
+#11 CACHED
+
+#12 [app stage-0 10/12] RUN pip install "pip<24.1"
+#12 CACHED
+
+#13 [app stage-0  2/12] RUN rm /bin/sh && ln -s /bin/bash /bin/sh
+#13 CACHED
+
+#14 [app stage-0  4/12] RUN apt-get install -y curl nano wget nginx git
+#14 CACHED
+
+#15 [app stage-0  6/12] RUN echo "deb https://dl.yarnpkg.com/debian/ stable main" | tee /etc/apt/sources.list.d/yarn.list
+#15 CACHED
+
+#16 [api stage-0 11/12] COPY src/requirements.txt .
+#16 CACHED
+
+#17 [app stage-0 12/12] RUN --mount=type=cache,target=/root/.cache/pip CFLAGS="-Wno-error=array-bounds" pip install -r requirements.txt
+#17 0.839 Collecting amqp==5.0.2
+#17 1.233   Downloading amqp-5.0.2-py3-none-any.whl (46 kB)
+#17 1.266      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.8/46.8 kB 1.3 MB/s eta 0:00:00
+#17 1.334 Collecting argon2-cffi==20.1.0
+#17 1.357   Downloading argon2-cffi-20.1.0.tar.gz (1.8 MB)
+#17 1.507      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 12.1 MB/s eta 0:00:00
+#17 1.575   Installing build dependencies: started
+#17 3.664   Installing build dependencies: finished with status 'done'
+#17 3.666   Getting requirements to build wheel: started
+#17 3.799   Getting requirements to build wheel: finished with status 'done'
+#17 3.801   Preparing metadata (pyproject.toml): started
+#17 3.945   Preparing metadata (pyproject.toml): finished with status 'done'
+#17 3.992 Collecting asgiref==3.3.1
+#17 4.015   Downloading asgiref-3.3.1-py3-none-any.whl (19 kB)
+#17 4.051 Collecting async-generator==1.10
+#17 4.075   Downloading async_generator-1.10-py3-none-any.whl (18 kB)
+#17 4.115 Collecting attrs==20.2.0
+#17 4.236   Downloading attrs-20.2.0-py2.py3-none-any.whl (48 kB)
+#17 4.411      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 48.1/48.1 kB 425.7 kB/s eta 0:00:00
+#17 4.445 Collecting backcall==0.2.0
+#17 4.468   Downloading backcall-0.2.0-py2.py3-none-any.whl (11 kB)
+#17 4.522 Collecting billiard==3.6.3.0
+#17 4.547   Downloading billiard-3.6.3.0-py3-none-any.whl (89 kB)
+#17 4.559      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 89.4/89.4 kB 8.0 MB/s eta 0:00:00
+#17 4.602 Collecting bleach==3.2.1
+#17 4.624   Downloading bleach-3.2.1-py2.py3-none-any.whl (145 kB)
+#17 4.643      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 146.0/146.0 kB 7.9 MB/s eta 0:00:00
+#17 4.707 Collecting celery==5.0.5
+#17 4.725   Downloading celery-5.0.5-py3-none-any.whl (392 kB)
+#17 4.769      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 392.7/392.7 kB 9.0 MB/s eta 0:00:00
+#17 4.814 Collecting certifi==2020.6.20
+#17 4.839   Downloading certifi-2020.6.20-py2.py3-none-any.whl (156 kB)
+#17 4.866      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 156.6/156.6 kB 5.9 MB/s eta 0:00:00
+#17 5.049 Collecting cffi==1.14.3
+#17 5.074   Downloading cffi-1.14.3-cp38-cp38-manylinux2014_aarch64.whl (208 kB)
+#17 5.102      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 208.2/208.2 kB 7.3 MB/s eta 0:00:00
+#17 5.179 Collecting chardet==3.0.4
+#17 5.199   Downloading chardet-3.0.4-py2.py3-none-any.whl (133 kB)
+#17 5.224      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 133.4/133.4 kB 5.2 MB/s eta 0:00:00
+#17 5.265 Collecting click==7.1.2
+#17 5.286   Downloading click-7.1.2-py2.py3-none-any.whl (82 kB)
+#17 5.296      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 82.8/82.8 kB 8.3 MB/s eta 0:00:00
+#17 5.324 Collecting click-didyoumean==0.0.3
+#17 5.346   Downloading click-didyoumean-0.0.3.tar.gz (2.6 kB)
+#17 5.351   Preparing metadata (setup.py): started
+#17 5.563   Preparing metadata (setup.py): finished with status 'done'
+#17 5.595 Collecting click-plugins==1.1.1
+#17 5.619   Downloading click_plugins-1.1.1-py2.py3-none-any.whl (7.5 kB)
+#17 5.651 Collecting click-repl==0.1.6
+#17 5.675   Downloading click_repl-0.1.6-py3-none-any.whl (4.2 kB)
+#17 5.705 Collecting cycler==0.10.0
+#17 5.730   Downloading cycler-0.10.0-py2.py3-none-any.whl (6.5 kB)
+#17 5.769 Collecting decorator==4.4.2
+#17 5.793   Downloading decorator-4.4.2-py2.py3-none-any.whl (9.2 kB)
+#17 5.827 Collecting defusedxml==0.6.0
+#17 5.849   Downloading defusedxml-0.6.0-py2.py3-none-any.whl (23 kB)
+#17 5.964 Collecting Django==3.0.5
+#17 5.983   Downloading Django-3.0.5-py3-none-any.whl (7.5 MB)
+#17 7.681      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.5/7.5 MB 4.4 MB/s eta 0:00:00
+#17 7.757 Collecting django-cors-headers==3.6.0
+#17 7.779   Downloading django_cors_headers-3.6.0-py3-none-any.whl (12 kB)
+#17 7.829 Collecting djangorestframework==3.12.2
+#17 7.851   Downloading djangorestframework-3.12.2-py3-none-any.whl (957 kB)
+#17 8.174      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 957.4/957.4 kB 3.0 MB/s eta 0:00:00
+#17 8.224 Collecting djangorestframework-simplejwt==4.6.0
+#17 8.243   Downloading djangorestframework_simplejwt-4.6.0-py3-none-any.whl (55 kB)
+#17 8.256      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.5/55.5 kB 3.7 MB/s eta 0:00:00
+#17 8.525 Collecting djongo==1.3.3
+#17 8.548   Downloading djongo-1.3.3.tar.gz (334 kB)
+#17 8.655      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 334.2/334.2 kB 3.1 MB/s eta 0:00:00
+#17 8.686   Preparing metadata (setup.py): started
+#17 8.794   Preparing metadata (setup.py): finished with status 'done'
+#17 8.826 Collecting entrypoints==0.3
+#17 8.850   Downloading entrypoints-0.3-py2.py3-none-any.whl (11 kB)
+#17 8.885 Collecting idna==2.10
+#17 8.909   Downloading idna-2.10-py2.py3-none-any.whl (58 kB)
+#17 8.922      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58.8/58.8 kB 4.6 MB/s eta 0:00:00
+#17 8.960 Collecting inflect==4.1.0
+#17 8.983   Downloading inflect-4.1.0-py3-none-any.whl (31 kB)
+#17 9.043 Collecting ipykernel==5.3.4
+#17 9.067   Downloading ipykernel-5.3.4-py3-none-any.whl (120 kB)
+#17 9.093      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 120.6/120.6 kB 4.5 MB/s eta 0:00:00
+#17 9.172 Collecting ipython==7.18.1
+#17 9.196   Downloading ipython-7.18.1-py3-none-any.whl (786 kB)
+#17 9.407      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 786.5/786.5 kB 3.7 MB/s eta 0:00:00
+#17 9.448 Collecting ipython-genutils==0.2.0
+#17 9.474   Downloading ipython_genutils-0.2.0-py2.py3-none-any.whl (26 kB)
+#17 9.519 Collecting jedi==0.17.2
+#17 9.542   Downloading jedi-0.17.2-py2.py3-none-any.whl (1.4 MB)
+#17 9.893      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 4.1 MB/s eta 0:00:00
+#17 9.946 Collecting Jinja2==2.11.2
+#17 9.971   Downloading Jinja2-2.11.2-py2.py3-none-any.whl (125 kB)
+#17 9.997      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 125.8/125.8 kB 4.8 MB/s eta 0:00:00
+#17 10.04 Collecting json5==0.9.5
+#17 10.06   Downloading json5-0.9.5-py2.py3-none-any.whl (17 kB)
+#17 10.11 Collecting jsonschema==3.2.0
+#17 10.14   Downloading jsonschema-3.2.0-py2.py3-none-any.whl (56 kB)
+#17 10.15      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 56.3/56.3 kB 4.1 MB/s eta 0:00:00
+#17 10.20 Collecting jupyter-client==6.1.7
+#17 10.22   Downloading jupyter_client-6.1.7-py3-none-any.whl (108 kB)
+#17 10.24      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 108.6/108.6 kB 4.1 MB/s eta 0:00:00
+#17 10.29 Collecting jupyter-core==4.6.3
+#17 10.31   Downloading jupyter_core-4.6.3-py2.py3-none-any.whl (83 kB)
+#17 10.32      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 83.3/83.3 kB 5.8 MB/s eta 0:00:00
+#17 10.47 Collecting jupyterlab==2.2.8
+#17 10.50   Downloading jupyterlab-2.2.8-py3-none-any.whl (7.8 MB)
+#17 11.95      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.8/7.8 MB 5.4 MB/s eta 0:00:00
+#17 11.99 Collecting jupyterlab-pygments==0.1.1
+#17 12.00   Downloading jupyterlab_pygments-0.1.1-py2.py3-none-any.whl (4.6 kB)
+#17 12.06 Collecting jupyterlab-server==1.2.0
+#17 12.08   Downloading jupyterlab_server-1.2.0-py3-none-any.whl (29 kB)
+#17 12.21 Collecting kiwisolver==1.3.1
+#17 12.24   Downloading kiwisolver-1.3.1-cp38-cp38-manylinux2014_aarch64.whl (78 kB)
+#17 12.25      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 78.3/78.3 kB 5.5 MB/s eta 0:00:00
+#17 12.31 Collecting kombu==5.0.2
+#17 12.33   Downloading kombu-5.0.2-py2.py3-none-any.whl (180 kB)
+#17 12.36      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 180.1/180.1 kB 5.0 MB/s eta 0:00:00
+#17 12.47 Collecting MarkupSafe==1.1.1
+#17 12.50   Downloading MarkupSafe-1.1.1-cp38-cp38-manylinux2014_aarch64.whl (33 kB)
+#17 12.78 Collecting matplotlib==3.3.2
+#17 12.80   Downloading matplotlib-3.3.2.tar.gz (37.9 MB)
+#17 21.92      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.9/37.9 MB 4.6 MB/s eta 0:00:00
+#17 22.99   Preparing metadata (setup.py): started
+#17 29.19   Preparing metadata (setup.py): finished with status 'done'
+#17 29.24 Collecting mistune==0.8.4
+#17 29.26   Downloading mistune-0.8.4-py2.py3-none-any.whl (16 kB)
+#17 29.30 Collecting nbclient==0.5.0
+#17 29.32   Downloading nbclient-0.5.0-py3-none-any.whl (65 kB)
+#17 29.34      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 65.4/65.4 kB 4.3 MB/s eta 0:00:00
+#17 29.38 Collecting nbconvert==6.0.4
+#17 29.40   Downloading nbconvert-6.0.4-py3-none-any.whl (505 kB)
+#17 29.49      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 505.5/505.5 kB 5.9 MB/s eta 0:00:00
+#17 29.53 Collecting nbformat==5.0.7
+#17 29.55   Downloading nbformat-5.0.7-py3-none-any.whl (170 kB)
+#17 29.59      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 170.6/170.6 kB 4.9 MB/s eta 0:00:00
+#17 29.63 Collecting nest-asyncio==1.4.0
+#17 29.65   Downloading nest_asyncio-1.4.0-py3-none-any.whl (5.2 kB)
+#17 29.73 Collecting notebook==6.1.4
+#17 29.75   Downloading notebook-6.1.4-py3-none-any.whl (9.5 MB)
+#17 32.94      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.5/9.5 MB 3.0 MB/s eta 0:00:00
+#17 33.31 Collecting numpy==1.19.2
+#17 33.33   Downloading numpy-1.19.2-cp38-cp38-manylinux2014_aarch64.whl (12.2 MB)
+#17 35.79      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.2/12.2 MB 5.1 MB/s eta 0:00:00
+#17 35.88 Collecting packaging==20.4
+#17 35.90   Downloading packaging-20.4-py2.py3-none-any.whl (37 kB)
+#17 36.14 Collecting pandas==1.1.2
+#17 36.16   Downloading pandas-1.1.2.tar.gz (5.2 MB)
+#17 37.43      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 4.1 MB/s eta 0:00:00
+#17 37.72   Installing build dependencies: started
+#17 104.0   Installing build dependencies: still running...
+#17 122.9   Installing build dependencies: finished with status 'done'
+#17 122.9   Getting requirements to build wheel: started
+#17 154.5   Getting requirements to build wheel: finished with status 'done'
+#17 154.5   Preparing metadata (pyproject.toml): started
+#17 155.0   Preparing metadata (pyproject.toml): finished with status 'done'
+#17 155.0 Collecting pandocfilters==1.4.2
+#17 155.0   Downloading pandocfilters-1.4.2.tar.gz (14 kB)
+#17 155.0   Preparing metadata (setup.py): started
+#17 155.1   Preparing metadata (setup.py): finished with status 'done'
+#17 155.2 Collecting parso==0.7.1
+#17 155.2   Downloading parso-0.7.1-py2.py3-none-any.whl (109 kB)
+#17 155.2      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 109.5/109.5 kB 4.2 MB/s eta 0:00:00
+#17 155.3 Collecting pexpect==4.8.0
+#17 155.3   Downloading pexpect-4.8.0-py2.py3-none-any.whl (59 kB)
+#17 155.3      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.0/59.0 kB 4.6 MB/s eta 0:00:00
+#17 155.3 Collecting pickleshare==0.7.5
+#17 155.3   Downloading pickleshare-0.7.5-py2.py3-none-any.whl (6.9 kB)
+#17 155.6 Collecting Pillow==8.0.1
+#17 155.7   Downloading Pillow-8.0.1-cp38-cp38-manylinux2014_aarch64.whl (2.1 MB)
+#17 156.1      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 5.3 MB/s eta 0:00:00
+#17 156.1 Collecting prometheus-client==0.8.0
+#17 156.1   Downloading prometheus_client-0.8.0-py2.py3-none-any.whl (53 kB)
+#17 156.1      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 53.6/53.6 kB 14.2 MB/s eta 0:00:00
+#17 156.2 Collecting prompt-toolkit==3.0.7
+#17 156.2   Downloading prompt_toolkit-3.0.7-py3-none-any.whl (355 kB)
+#17 156.3      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 355.1/355.1 kB 5.7 MB/s eta 0:00:00
+#17 156.3 Collecting ptyprocess==0.6.0
+#17 156.3   Downloading ptyprocess-0.6.0-py2.py3-none-any.whl (39 kB)
+#17 156.4 Collecting pycparser==2.20
+#17 156.4   Downloading pycparser-2.20-py2.py3-none-any.whl (112 kB)
+#17 156.4      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 112.0/112.0 kB 8.8 MB/s eta 0:00:00
+#17 156.5 Collecting Pygments==2.7.1
+#17 156.5   Downloading Pygments-2.7.1-py3-none-any.whl (944 kB)
+#17 156.6      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 944.7/944.7 kB 5.9 MB/s eta 0:00:00
+#17 156.7 Collecting PyJWT==1.7.1
+#17 156.7   Downloading PyJWT-1.7.1-py2.py3-none-any.whl (18 kB)
+#17 157.3 Collecting pymongo==3.11.2
+#17 157.3   Downloading pymongo-3.11.2-cp38-cp38-manylinux2014_aarch64.whl (530 kB)
+#17 157.4      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 530.0/530.0 kB 5.6 MB/s eta 0:00:00
+#17 157.4 Collecting pyparsing==2.4.7
+#17 157.5   Downloading pyparsing-2.4.7-py2.py3-none-any.whl (67 kB)
+#17 157.5      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 67.8/67.8 kB 5.1 MB/s eta 0:00:00
+#17 157.5 Collecting pyrsistent==0.17.3
+#17 157.5   Downloading pyrsistent-0.17.3.tar.gz (106 kB)
+#17 157.6      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 106.9/106.9 kB 7.9 MB/s eta 0:00:00
+#17 157.6   Preparing metadata (setup.py): started
+#17 157.7   Preparing metadata (setup.py): finished with status 'done'
+#17 157.7 Collecting python-dateutil==2.8.1
+#17 157.7   Downloading python_dateutil-2.8.1-py2.py3-none-any.whl (227 kB)
+#17 157.8      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 227.2/227.2 kB 6.9 MB/s eta 0:00:00
+#17 157.8 Collecting pytz==2020.1
+#17 157.8   Downloading pytz-2020.1-py2.py3-none-any.whl (510 kB)
+#17 157.9      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 510.2/510.2 kB 5.7 MB/s eta 0:00:00
+#17 158.4 Collecting pyzmq==19.0.2
+#17 158.4   Downloading pyzmq-19.0.2.tar.gz (1.2 MB)
+#17 158.6      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 5.9 MB/s eta 0:00:00
+#17 158.7   Preparing metadata (setup.py): started
+#17 158.8   Preparing metadata (setup.py): finished with status 'done'
+#17 158.9 Collecting redis==3.5.3
+#17 158.9   Downloading redis-3.5.3-py2.py3-none-any.whl (72 kB)
+#17 158.9      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 72.1/72.1 kB 5.2 MB/s eta 0:00:00
+#17 159.0 Collecting requests==2.24.0
+#17 159.0   Downloading requests-2.24.0-py2.py3-none-any.whl (61 kB)
+#17 159.0      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 61.8/61.8 kB 4.2 MB/s eta 0:00:00
+#17 159.0 Collecting Send2Trash==1.5.0
+#17 159.1   Downloading Send2Trash-1.5.0-py3-none-any.whl (12 kB)
+#17 159.1 Collecting six==1.15.0
+#17 159.1   Downloading six-1.15.0-py2.py3-none-any.whl (10 kB)
+#17 159.2 Collecting sqlparse==0.2.4
+#17 159.2   Downloading sqlparse-0.2.4-py2.py3-none-any.whl (38 kB)
+#17 159.2 Collecting terminado==0.9.1
+#17 159.2   Downloading terminado-0.9.1-py3-none-any.whl (13 kB)
+#17 159.5 Collecting testpath==0.4.4
+#17 159.5   Downloading testpath-0.4.4-py2.py3-none-any.whl (163 kB)
+#17 159.5      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 163.9/163.9 kB 7.0 MB/s eta 0:00:00
+#17 159.6 Collecting tornado==6.0.4
+#17 159.6   Downloading tornado-6.0.4.tar.gz (496 kB)
+#17 159.7      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 496.2/496.2 kB 7.2 MB/s eta 0:00:00
+#17 159.8   Preparing metadata (setup.py): started
+#17 159.9   Preparing metadata (setup.py): finished with status 'done'
+#17 159.9 Collecting traitlets==5.0.4
+#17 159.9   Downloading traitlets-5.0.4-py3-none-any.whl (98 kB)
+#17 159.9      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 98.4/98.4 kB 7.9 MB/s eta 0:00:00
+#17 160.0 Collecting urllib3==1.25.10
+#17 160.0   Downloading urllib3-1.25.10-py2.py3-none-any.whl (127 kB)
+#17 160.0      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.6/127.6 kB 5.1 MB/s eta 0:00:00
+#17 160.1 Collecting uWSGI==2.0.19.1
+#17 160.1   Downloading uWSGI-2.0.19.1.tar.gz (803 kB)
+#17 160.2      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 803.9/803.9 kB 7.1 MB/s eta 0:00:00
+#17 160.3   Preparing metadata (setup.py): started
+#17 160.5   Preparing metadata (setup.py): finished with status 'done'
+#17 160.5 Collecting vine==5.0.0
+#17 160.5   Downloading vine-5.0.0-py2.py3-none-any.whl (9.4 kB)
+#17 160.6 Collecting wcwidth==0.2.5
+#17 160.6   Downloading wcwidth-0.2.5-py2.py3-none-any.whl (30 kB)
+#17 160.6 Collecting webencodings==0.5.1
+#17 160.7   Downloading webencodings-0.5.1-py2.py3-none-any.whl (11 kB)
+#17 160.9 Requirement already satisfied: setuptools>=18.5 in /usr/local/lib/python3.8/site-packages (from ipython==7.18.1->-r requirements.txt (line 29)) (57.5.0)
+#17 161.4 Building wheels for collected packages: argon2-cffi, click-didyoumean, djongo, matplotlib, pandas, pandocfilters, pyrsistent, pyzmq, tornado, uWSGI
+#17 161.4   Building wheel for argon2-cffi (pyproject.toml): started
+#17 162.3   Building wheel for argon2-cffi (pyproject.toml): finished with status 'done'
+#17 162.3   Created wheel for argon2-cffi: filename=argon2_cffi-20.1.0-cp38-abi3-linux_aarch64.whl size=90745 sha256=45f5718774e02ae1b088b945a40faa787d9881af50495579fa5511e2b5e39428
+#17 162.3   Stored in directory: /root/.cache/pip/wheels/a8/61/59/3fb44bae5cfd2c3d86682f7778670cb0800f7da9bd98450d70
+#17 162.3   Building wheel for click-didyoumean (setup.py): started
+#17 162.4   Building wheel for click-didyoumean (setup.py): finished with status 'done'
+#17 162.4   Created wheel for click-didyoumean: filename=click_didyoumean-0.0.3-py3-none-any.whl size=2148 sha256=84000875d4f9aa0d10039946abb970f97efde895263829f55915f5618c90fafc
+#17 162.4   Stored in directory: /root/.cache/pip/wheels/c2/97/1e/c7dda0b8e9616dcd8df2a2882e556ef62879967ac31e0e3d04
+#17 162.4   Building wheel for djongo (setup.py): started
+#17 162.6   Building wheel for djongo (setup.py): finished with status 'done'
+#17 162.6   Created wheel for djongo: filename=djongo-1.3.3-py3-none-any.whl size=342587 sha256=6d3c210eae7bc5e9a941db347c14a7835722af5b97e4b6bbdecde6baf76d2866
+#17 162.6   Stored in directory: /root/.cache/pip/wheels/14/23/56/d46db8dfb419f1d77449c381c99ef5a299dd72b60974f3fec8
+#17 162.6   Building wheel for matplotlib (setup.py): started
+#17 208.8   Building wheel for matplotlib (setup.py): finished with status 'done'
+#17 208.9   Created wheel for matplotlib: filename=matplotlib-3.3.2-cp38-cp38-linux_aarch64.whl size=11753760 sha256=845486ac641c2fd22bfe8320194388ea115b20cc4524200483f3ae8fdf9e8d95
+#17 208.9   Stored in directory: /root/.cache/pip/wheels/66/41/04/e54b5a9688eb0e949156e33f3043c92b7ecff664810ac2a298
+#17 208.9   Building wheel for pandas (pyproject.toml): started
+#17 278.5   Building wheel for pandas (pyproject.toml): still running...
+#17 340.3   Building wheel for pandas (pyproject.toml): still running...
+#17 428.7   Building wheel for pandas (pyproject.toml): still running...
+#17 494.4   Building wheel for pandas (pyproject.toml): still running...
+#17 555.6   Building wheel for pandas (pyproject.toml): still running...
+#17 618.8   Building wheel for pandas (pyproject.toml): still running...
+#17 624.6   Building wheel for pandas (pyproject.toml): finished with status 'done'
+#17 624.6   Created wheel for pandas: filename=pandas-1.1.2-cp38-cp38-linux_aarch64.whl size=39622386 sha256=21682d059af008b819a9b4be6a1a55c39352918044f567bd6d1f108920090283
+#17 624.6   Stored in directory: /root/.cache/pip/wheels/9a/03/34/e953fd5e75eb7fcfa766d8f38f74d8d37cfd02451ed9141ce1
+#17 624.7   Building wheel for pandocfilters (setup.py): started
+#17 624.8   Building wheel for pandocfilters (setup.py): finished with status 'done'
+#17 624.8   Created wheel for pandocfilters: filename=pandocfilters-1.4.2-py3-none-any.whl size=7872 sha256=9204b1214a7fafc3a991d2447791ad2be3c511b49a993eb8856eda0309308585
+#17 624.8   Stored in directory: /root/.cache/pip/wheels/f6/08/65/e4636b703d0e870cd62692dafd6b47db27287fe80cea433722
+#17 624.8   Building wheel for pyrsistent (setup.py): started
+#17 625.4   Building wheel for pyrsistent (setup.py): finished with status 'done'
+#17 625.4   Created wheel for pyrsistent: filename=pyrsistent-0.17.3-cp38-cp38-linux_aarch64.whl size=117985 sha256=3e2cc5c46f50639a5847048be3df3783ebb2d15eeb483e58b13b87fb67fd2a21
+#17 625.4   Stored in directory: /root/.cache/pip/wheels/3d/22/08/7042eb6309c650c7b53615d5df5cc61f1ea9680e7edd3a08d2
+#17 625.4   Building wheel for pyzmq (setup.py): started
+#17 680.3   Building wheel for pyzmq (setup.py): finished with status 'done'
+#17 680.3   Created wheel for pyzmq: filename=pyzmq-19.0.2-cp38-cp38-linux_aarch64.whl size=6857393 sha256=5ad54840363fede81438b86419e606394ffb77d0b3b701fef66f65e85ddb2358
+#17 680.3   Stored in directory: /root/.cache/pip/wheels/92/3e/ed/8339d103e5fecdc05012215c299e74b491d3317a29b8364ed1
+#17 680.3   Building wheel for tornado (setup.py): started
+#17 680.6   Building wheel for tornado (setup.py): finished with status 'done'
+#17 680.6   Created wheel for tornado: filename=tornado-6.0.4-cp38-cp38-linux_aarch64.whl size=423328 sha256=eced9cdcbeb4c5b866ff7f8495e3bd282179c071815896b122f4a03929a1a7ca
+#17 680.6   Stored in directory: /root/.cache/pip/wheels/88/79/e5/598ba17e85eccf2626eab62e4ee8452895636cd542650d450d
+#17 680.6   Building wheel for uWSGI (setup.py): started
+#17 683.0   Building wheel for uWSGI (setup.py): finished with status 'done'
+#17 683.0   Created wheel for uWSGI: filename=uWSGI-2.0.19.1-cp38-cp38-linux_aarch64.whl size=534482 sha256=62b38b4344ca79765e471a51a79b99181e80a02a9c383c98c47f2aaf5ee5f777
+#17 683.0   Stored in directory: /root/.cache/pip/wheels/87/01/0f/2fc9c74a1ae010de7d8b17d90f6b39595cbb8ac5169345fcb8
+#17 683.0 Successfully built argon2-cffi click-didyoumean djongo matplotlib pandas pandocfilters pyrsistent pyzmq tornado uWSGI
+#17 683.3 Installing collected packages: webencodings, wcwidth, uWSGI, testpath, sqlparse, Send2Trash, pytz, PyJWT, ptyprocess, prometheus-client, pickleshare, pandocfilters, mistune, json5, ipython-genutils, chardet, certifi, billiard, backcall, vine, urllib3, traitlets, tornado, six, redis, pyzmq, pyrsistent, pyparsing, pymongo, Pygments, pycparser, prompt-toolkit, Pillow, pexpect, parso, numpy, nest-asyncio, MarkupSafe, kiwisolver, inflect, idna, entrypoints, defusedxml, decorator, click, attrs, async-generator, asgiref, terminado, requests, python-dateutil, packaging, jupyterlab-pygments, jupyter-core, jsonschema, Jinja2, jedi, Django, cycler, click-repl, click-plugins, click-didyoumean, cffi, amqp, pandas, nbformat, matplotlib, kombu, jupyter-client, ipython, djongo, djangorestframework, django-cors-headers, bleach, argon2-cffi, nbclient, ipykernel, djangorestframework-simplejwt, celery, nbconvert, notebook, jupyterlab-server, jupyterlab
+#17 692.0 Successfully installed Django-3.0.5 Jinja2-2.11.2 MarkupSafe-1.1.1 Pillow-8.0.1 PyJWT-1.7.1 Pygments-2.7.1 Send2Trash-1.5.0 amqp-5.0.2 argon2-cffi-20.1.0 asgiref-3.3.1 async-generator-1.10 attrs-20.2.0 backcall-0.2.0 billiard-3.6.3.0 bleach-3.2.1 celery-5.0.5 certifi-2020.6.20 cffi-1.14.3 chardet-3.0.4 click-7.1.2 click-didyoumean-0.0.3 click-plugins-1.1.1 click-repl-0.1.6 cycler-0.10.0 decorator-4.4.2 defusedxml-0.6.0 django-cors-headers-3.6.0 djangorestframework-3.12.2 djangorestframework-simplejwt-4.6.0 djongo-1.3.3 entrypoints-0.3 idna-2.10 inflect-4.1.0 ipykernel-5.3.4 ipython-7.18.1 ipython-genutils-0.2.0 jedi-0.17.2 json5-0.9.5 jsonschema-3.2.0 jupyter-client-6.1.7 jupyter-core-4.6.3 jupyterlab-2.2.8 jupyterlab-pygments-0.1.1 jupyterlab-server-1.2.0 kiwisolver-1.3.1 kombu-5.0.2 matplotlib-3.3.2 mistune-0.8.4 nbclient-0.5.0 nbconvert-6.0.4 nbformat-5.0.7 nest-asyncio-1.4.0 notebook-6.1.4 numpy-1.19.2 packaging-20.4 pandas-1.1.2 pandocfilters-1.4.2 parso-0.7.1 pexpect-4.8.0 pickleshare-0.7.5 prometheus-client-0.8.0 prompt-toolkit-3.0.7 ptyprocess-0.6.0 pycparser-2.20 pymongo-3.11.2 pyparsing-2.4.7 pyrsistent-0.17.3 python-dateutil-2.8.1 pytz-2020.1 pyzmq-19.0.2 redis-3.5.3 requests-2.24.0 six-1.15.0 sqlparse-0.2.4 terminado-0.9.1 testpath-0.4.4 tornado-6.0.4 traitlets-5.0.4 uWSGI-2.0.19.1 urllib3-1.25.10 vine-5.0.0 wcwidth-0.2.5 webencodings-0.5.1
+#17 692.0 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#17 692.0 
+#17 692.0 [notice] A new release of pip is available: 23.0.1 -> 25.0.1
+#17 692.0 [notice] To update, run: pip install --upgrade pip
+#17 DONE 693.1s
+
+#18 [app] exporting to image
+#18 exporting layers
+#18 ...
+
+#19 [api] exporting to image
+#19 ...
+
+#18 [app] exporting to image
+#18 exporting layers 10.8s done
+#18 exporting manifest sha256:0e3cd48f639f732f93c0da57519fae94f9a0eb930fa895a08ba37bf621b25b9c done
+#18 exporting config sha256:66355a68753612e02d99999e7065cc32bd0a7ba80d3a444c3f369dc521b6a867 done
+#18 exporting attestation manifest sha256:ef9a037ebc83c4beff01a9c742e5ce0297806f6d0a059bf8c99a2eddb2c8505c 0.0s done
+#18 exporting manifest list sha256:a91063e490a8a1d2893613112920209e7dd2c5a5c5b5e048d54e441807fbbc37 done
+#18 naming to docker.io/library/adbrew-todo-app:latest done
+#18 unpacking to docker.io/library/adbrew-todo-app:latest
+#18 unpacking to docker.io/library/adbrew-todo-app:latest 4.5s done
+#18 DONE 15.3s
+
+#19 [api] exporting to image
+#19 exporting layers 10.8s done
+#19 exporting manifest sha256:165bd6ccc7286d9088064f74352901330a495b2c564ae494967d0e91b4a09e1c done
+#19 exporting config sha256:72e7ed5fdfb55b3ab701d61c2ed7a5bba3ab04033ae736fd26d9f695efb966e7 done
+#19 exporting attestation manifest sha256:032c26922d8be143a6eacbf692800e4468c6caa6e33323bbdd766ee81b9a2fe1 0.0s done
+#19 exporting manifest list sha256:c2886f11edc0c9b1db902eb860b3e7f554ab14db36b8ec90631f85900d979167 done
+#19 naming to docker.io/library/adbrew-todo-api:latest done
+#19 unpacking to docker.io/library/adbrew-todo-api:latest 4.5s done
+#19 DONE 15.3s
+
+#20 [app] resolving provenance for metadata file
+#20 DONE 0.0s
+
+#21 [api] resolving provenance for metadata file
+#21 DONE 0.0s
+ Image adbrew-todo-api Built 
+ Image adbrew-todo-app Built 
